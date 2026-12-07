@@ -1,0 +1,5 @@
+{%- assign managed_url = include.url | default: '/' -%}
+{%- assign url_prefix = managed_url | slice: 0, 2 -%}
+{%- assign url_initial = managed_url | slice: 0, 1 -%}
+{%- if managed_url contains '://' or managed_url contains 'mailto:' or managed_url contains 'tel:' or url_prefix == '//' or url_initial == '#' -%}{{- managed_url | escape -}}
+{%- else -%}{{- managed_url | relative_url | escape -}}{%- endif -%}

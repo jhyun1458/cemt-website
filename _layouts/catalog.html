@@ -1,0 +1,21 @@
+---
+layout: default
+---
+{% assign intro_key = page.catalog | append: '_intro' %}{% assign empty_key = page.catalog | append: '_empty' %}{% assign catalog_intro = site.data.portal[intro_key] %}
+<div class="catalog-heading"><span class="catalog-emblem">{% include portal-icon.html name=page.icon %}</span><div>{% include page-heading.html title=page.title eyebrow=page.eyebrow text=catalog_intro %}</div></div>
+{% assign records = site.data[page.catalog] | where: 'visible',true %}
+<div data-catalog>
+{% if records.size > 0 %}
+<div class="catalog-tools"><label for="catalog-search">{{ page.title }} 검색</label><input id="catalog-search" type="search" placeholder="제목 · 이름 · 기관 · 연도로 검색" data-catalog-search><p data-catalog-status role="status" aria-live="polite"></p></div>
+<div class="catalog-grid catalog-{{ page.catalog }}">
+{% for record in records %}<article class="catalog-record" id="record-{{ forloop.index }}" data-catalog-record>
+{% if record.image and record.image != '' %}<img class="catalog-image" src="{{ record.image | relative_url }}" alt="{{ record.title | escape }}" loading="lazy">{% else %}<div class="catalog-art catalog-art-{{ page.icon }}">{% include portal-icon.html name=page.icon %}<span>{{ page.eyebrow | escape }}</span></div>{% endif %}
+<div class="catalog-copy">{% if record.status and record.status != '' %}<p class="record-badge">{{ record.status | escape }}</p>{% endif %}<h2>{{ record.title | escape }}</h2><p class="record-summary">{{ record.summary | escape }}</p>
+<dl class="record-details">{% for field in page.fields %}{% assign value = record[field.key] %}{% if value and value != '' %}<div><dt>{{ field.label | escape }}</dt><dd>{{ value | escape }}</dd></div>{% endif %}{% endfor %}</dl>
+{% if record.body and record.body != '' %}<div class="prose">{{ record.body | markdownify }}</div>{% endif %}
+{% if record.source_url and record.source_url != '' %}<a class="source-link" href="{{ record.source_url | escape }}">{{ record.source_label | default: '공개 자료 보기' | escape }}</a>{% endif %}
+</div></article>{% endfor %}</div>
+<p class="empty-search" data-catalog-empty hidden>검색 결과가 없습니다. 다른 검색어를 입력해 주세요.</p>
+{% else %}<div class="catalog-empty"><span>{% include portal-icon.html name=page.icon %}</span><h2>{{ page.title }}</h2><p>{{ site.data.portal[empty_key] | escape }}</p><a class="action secondary" href="{{ '/contact/' | relative_url }}">관련 문의</a></div>{% endif %}
+</div>
+<div class="catalog-bottom"><p>연구와 사람, 그리고 새로운 연결.</p><div class="inline-links"><a href="{{ '/research/' | relative_url }}">연구 소개</a><a href="{{ '/publications/' | relative_url }}">논문·특허</a><a href="{{ '/contact/' | relative_url }}">Contact</a></div></div>

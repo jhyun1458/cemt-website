@@ -1,0 +1,27 @@
+---
+---
+// Controls exposed by Pages CMS. Presets deliberately keep responsive layouts intact.
+.managed-home-section { display: flow-root; }
+body[data-spacing="airy"] .managed-home-section { margin-block: 30px; }
+body[data-spacing="compact"] .managed-home-section { margin-block: -8px; }
+body[data-font-size="large"] #main p, body[data-font-size="large"] #main li { font-size: 1.12em; }
+body[data-roundness="square"] .impact-card, body[data-roundness="square"] .infra-card,
+body[data-roundness="square"] .catalog-record, body[data-roundness="square"] .portal-visual,
+body[data-roundness="square"] .featured-papers article, body[data-roundness="square"] .managed-custom { border-radius: 6px; }
+body[data-hero-fit="cover"] .portal-hero-figure .portal-visual img { object-fit: cover; }
+body[data-hero-fit="contain"] .portal-hero-figure .portal-visual img { object-fit: contain; }
+.brand img { object-fit: contain; }
+.managed-custom { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: center; padding: 34px; margin: 34px 0; background: #f1f6f7; border: 1px solid #e1e9eb; border-radius: 22px; }
+.managed-custom h2 { margin-top: 0; }
+.managed-custom > img { width: 100%; max-height: 470px; object-fit: contain; border-radius: 16px; }
+.managed-custom.image-left > img { grid-column: 1; grid-row: 1; }
+.managed-custom.image-left > div { grid-column: 2; grid-row: 1; }
+.managed-custom.no-image { grid-template-columns: 1fr; }
+.managed-custom.no-image > div { grid-column: 1; }
+.managed-page-cover { display: block; width: 100%; max-height: 520px; object-fit: contain; margin: 0 auto 32px; border-radius: 20px; }
+.managed-page-body { max-width: 950px; margin: 0 auto 50px; }
+.managed-page-body img, .managed-custom .prose img { max-width: 100%; height: auto; }
+.managed-section-description { color: #557078; }
+.footer-note { max-width: 1200px; margin: 24px auto 0; }
+.managed-visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+@media(max-width:760px) { .managed-custom { grid-template-columns: 1fr; padding: 24px; gap: 22px; }.managed-custom.image-left > img,.managed-custom.image-left > div { grid-column: 1; grid-row: auto; } }

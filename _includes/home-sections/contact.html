@@ -1,0 +1,2 @@
+{% if section.description and section.description != '' %}<p class="managed-section-description">{{ section.description | escape | newline_to_br }}</p>{% endif %}
+<div class="portal-invitation"><div><p class="eyebrow">CONNECT WITH CEMT</p><h2>{{ section.title | default: site.data.portal.contact_heading | escape | newline_to_br }}</h2></div><div><a class="action primary" href="{{ '/contact/' | relative_url }}">연구·협력 문의</a><a class="action secondary" href="{{ '/join/' | relative_url }}">모집 안내 보기</a></div></div>

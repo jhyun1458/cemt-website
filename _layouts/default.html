@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="{{ site.lang | default: 'ko' }}" data-dark="false">
 {% include head.html %}
-<body>
+<body data-font-size="{{ site.data.editor_settings.font_size | default: 'standard' | escape }}" data-spacing="{{ site.data.editor_settings.spacing | default: 'comfortable' | escape }}" data-roundness="{{ site.data.editor_settings.roundness | default: 'soft' | escape }}" data-hero-fit="{{ site.data.editor_settings.hero_fit | default: 'contain' | escape }}" data-palette="{{ site.data.portal.palette | default: 'ocean' | escape }}" class="{% if page.url == '/' %}site-home{% else %}site-inner{% endif %}">
 <a class="skip-link" href="#main">본문 바로가기</a>
 {% include header.html %}
 <main id="main">{% include content.html content=content %}</main>

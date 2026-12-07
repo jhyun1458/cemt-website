@@ -1,0 +1,4 @@
+<div class="portal-hero">
+<div class="portal-hero-copy"><p class="eyebrow">{{ site.data.site.affiliation | escape }}</p><p class="hero-kicker">{{ site.data.portal.hero_kicker | escape }}</p><h1>{{ section.title | default: site.data.site.hero_heading | escape | newline_to_br }}</h1><p class="hero-intro">{{ section.description | default: site.data.site.intro | escape }}</p><div class="hero-actions"><a class="action primary" href="{{ '/research/' | relative_url }}">연구 둘러보기</a><a class="action secondary" href="{{ '/about/' | relative_url }}">CEMT 소개</a></div></div>
+<figure class="portal-hero-figure simple-carbon-figure">{% include portal-artwork.html kind="hero" motion=true %}</figure>
+</div>

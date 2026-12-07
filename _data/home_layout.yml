@@ -1,0 +1,77 @@
+- label: 첫 화면 · 대표 이미지
+  kind: hero
+  order: 10
+  visible: true
+  title: ''
+  description: ''
+  count: 3
+- label: 성과 바로가기
+  kind: shortcuts
+  order: 20
+  visible: true
+  title: ''
+  description: ''
+  count: 3
+- label: 연구실 소개
+  kind: intro
+  order: 30
+  visible: true
+  title: ''
+  description: ''
+  count: 3
+- label: 공개 자료 집계
+  kind: stats
+  order: 40
+  visible: true
+  title: ''
+  description: ''
+  count: 3
+- label: 연구 소개
+  kind: research
+  order: 50
+  visible: true
+  title: ''
+  description: ''
+  count: 3
+- label: 기술이전 · 수상 · 협력
+  kind: impact
+  order: 60
+  visible: true
+  title: ''
+  description: ''
+  count: 3
+- label: 연구과제 · 시설 안내
+  kind: infrastructure
+  order: 70
+  visible: true
+  title: ''
+  description: ''
+  count: 3
+- label: PI 미리보기
+  kind: people
+  order: 80
+  visible: true
+  title: ''
+  description: ''
+  count: 4
+- label: 논문 미리보기
+  kind: publications
+  order: 90
+  visible: true
+  title: ''
+  description: ''
+  count: 3
+- label: 소식 · 세미나 · 갤러리
+  kind: news
+  order: 100
+  visible: true
+  title: ''
+  description: ''
+  count: 3
+- label: 문의 · 모집 안내
+  kind: contact
+  order: 110
+  visible: true
+  title: ''
+  description: ''
+  count: 3

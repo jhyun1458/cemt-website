@@ -1,0 +1,14 @@
+{% assign animate_default = false %}{% if include.motion and site.data.editor_settings.default_animation != false %}{% assign animate_default = true %}{% endif %}
+{% assign visual_path = site.data.portal.hero_art %}
+{% if include.kind == 'research' %}{% assign visual_path = site.data.portal.research_art %}{% endif %}
+{% if include.kind == 'hero' and site.data.site.hero_image and site.data.site.hero_image != '' %}{% assign visual_path = site.data.site.hero_image %}{% endif %}
+{% assign simple_visual = false %}
+{% if visual_path == nil or visual_path == '' or visual_path == '/images/design/carbon-energy.png' or visual_path == '/images/design/material-interface.png' or visual_path == '/images/design/carbon-battery.gif' or visual_path == '/images/design/carbon-battery-still.png' %}{% assign simple_visual = true %}{% endif %}
+{% if simple_visual %}
+<div class="portal-visual simple-visual" {% if animate_default %}data-carbon-motion{% endif %}>
+{% if animate_default %}
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="{{ '/images/design/carbon-battery-still.png' | relative_url }}"><img src="{{ '/images/design/carbon-battery.gif' | relative_url }}" width="960" height="640" alt="탄소 육각 격자와 배터리를 연결한 개념 애니메이션" data-animated-src="{{ '/images/design/carbon-battery.gif' | relative_url }}" data-still-src="{{ '/images/design/carbon-battery-still.png' | relative_url }}" fetchpriority="high"></picture>
+<button class="carbon-motion-toggle" type="button" aria-pressed="false" hidden>움직임 멈추기</button>
+{% else %}<img src="{{ '/images/design/carbon-battery-still.png' | relative_url }}" width="960" height="640" alt="탄소 육각 격자와 배터리를 표현한 개념 그림" loading="lazy">{% endif %}
+</div><figcaption>{{ site.data.portal.hero_art_note | default: '탄소 구조와 배터리 · 개념 그래픽' | escape }}</figcaption>
+{% else %}<div class="portal-visual custom-visual"><img src="{{ visual_path | relative_url }}" alt="{{ site.data.site.full_name | escape }}" {% if include.motion %}fetchpriority="high"{% else %}loading="lazy"{% endif %}></div>{% endif %}

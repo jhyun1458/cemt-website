@@ -127,8 +127,7 @@ content:
     label: 공개
     type: boolean
     default: false
-  - &id002
-    name: source_url
+  - name: source_url
     label: 기존 내용 출처
     type: string
     description: 이전 홈페이지의 출처 기록입니다. 신규 작성 시 비워 두어도 됩니다.
@@ -156,8 +155,7 @@ content:
     label: 사진 / 그림
     type: image
     description: Media에서 업로드하거나 선택하세요. 비워 두어도 됩니다.
-  - &id001
-    name: visible
+  - name: visible
     label: 공개
     type: boolean
     default: false
@@ -210,8 +208,14 @@ content:
   - name: note
     label: '추가 표기 (예: Selected as Front Cover)'
     type: string
-  - *id001
-  - *id002
+  - name: visible
+    label: 공개
+    type: boolean
+    default: false
+  - name: source_url
+    label: 기존 내용 출처
+    type: string
+    description: 이전 홈페이지의 출처 기록입니다. 신규 작성 시 비워 두어도 됩니다.
   list: true
 - name: patents
   label: 특허
@@ -245,8 +249,14 @@ content:
   - name: link
     label: 확인된 특허 URL
     type: string
-  - *id001
-  - *id002
+  - name: visible
+    label: 공개
+    type: boolean
+    default: false
+  - name: source_url
+    label: 기존 내용 출처
+    type: string
+    description: 이전 홈페이지의 출처 기록입니다. 신규 작성 시 비워 두어도 됩니다.
   list: true
 - name: news
   label: Media & News
@@ -293,7 +303,10 @@ content:
     label: 공개
     type: boolean
     default: false
-  - *id002
+  - name: source_url
+    label: 기존 내용 출처
+    type: string
+    description: 이전 홈페이지의 출처 기록입니다. 신규 작성 시 비워 두어도 됩니다.
   - name: body
     label: 본문
     type: rich-text
@@ -325,8 +338,680 @@ content:
     default: ''
     options:
       format: yyyy-MM-dd
-  - *id001
+  - name: visible
+    label: 공개
+    type: boolean
+    default: false
   list: true
+- name: portal
+  label: 확장 화면 · 색상 · 소개 문구
+  type: file
+  path: _data/portal.yml
+  format: yaml
+  operations: false
+  fields:
+  - name: palette
+    label: 전체 색상
+    type: select
+    options:
+      values:
+      - value: ocean
+        label: 청록 + 코발트
+      - value: blue
+        label: 블루 + 실버
+      - value: amber
+        label: 차콜 + 앰버
+    default: ocean
+  - name: hero_kicker
+    label: 첫 화면 영문 키워드
+    type: string
+  - name: hero_art
+    label: 기본 대표 그래픽
+    type: image
+  - name: research_art
+    label: 연구 소개 그래픽
+    type: image
+  - name: hero_art_note
+    label: 그래픽 설명
+    type: string
+  - name: home_motto
+    label: 홈 소개 큰 제목
+    type: text
+  - name: home_description
+    label: 홈 소개 문장
+    type: text
+  - name: show_stats
+    label: 공개 자료 집계 표시
+    type: boolean
+    default: true
+  - name: about_body
+    label: 연구실 소개 본문
+    type: rich-text
+  - name: research_heading
+    label: 홈 연구 섹션 제목
+    type: text
+  - name: research_note
+    label: 연구 키워드 안내
+    type: text
+  - name: impact_heading
+    label: 홈 성과 섹션 제목
+    type: text
+  - name: contact_heading
+    label: 홈 문의 섹션 제목
+    type: text
+  - name: transfer_intro
+    label: 기술이전 소개
+    type: text
+  - name: transfer_empty
+    label: 기술이전 빈 목록 안내
+    type: text
+  - name: awards_intro
+    label: 수상·선정 소개
+    type: text
+  - name: awards_empty
+    label: 수상·선정 빈 목록 안내
+    type: text
+  - name: partners_intro
+    label: 산학연 협력 소개
+    type: text
+  - name: partners_empty
+    label: 산학연 협력 빈 목록 안내
+    type: text
+  - name: projects_intro
+    label: 연구과제 소개
+    type: text
+  - name: projects_empty
+    label: 연구과제 빈 목록 안내
+    type: text
+  - name: facilities_intro
+    label: 연구시설·장비 소개
+    type: text
+  - name: facilities_empty
+    label: 연구시설·장비 빈 목록 안내
+    type: text
+  - name: seminars_intro
+    label: 세미나·행사 소개
+    type: text
+  - name: seminars_empty
+    label: 세미나·행사 빈 목록 안내
+    type: text
+  - name: openings_intro
+    label: 모집 안내 소개
+    type: text
+  - name: openings_empty
+    label: 모집 안내 빈 목록 안내
+    type: text
+- name: transfer
+  label: 기술이전
+  type: file
+  path: _data/transfer.yml
+  format: yaml
+  operations: false
+  list: true
+  fields:
+  - name: title
+    label: 제목
+    type: string
+    required: true
+  - name: summary
+    label: 목록용 요약
+    type: text
+  - name: partner
+    label: 이전 기업 · 기관
+    type: string
+  - name: period
+    label: 이전 연도 · 기간
+    type: string
+  - name: status
+    label: 공개 상태
+    type: string
+  - name: value
+    label: 공개 가능한 계약 규모
+    type: string
+  - name: body
+    label: 상세 내용
+    type: rich-text
+  - name: image
+    label: 사진 · 대표 이미지
+    type: image
+  - name: source_url
+    label: 공개 자료 · 관련 링크
+    type: string
+  - name: source_label
+    label: 링크 설명
+    type: string
+  - name: visible
+    label: 공개
+    type: boolean
+    default: false
+- name: awards
+  label: 수상·선정
+  type: file
+  path: _data/awards.yml
+  format: yaml
+  operations: false
+  list: true
+  fields:
+  - name: title
+    label: 제목
+    type: string
+    required: true
+  - name: summary
+    label: 목록용 요약
+    type: text
+  - name: recipient
+    label: 수상자
+    type: string
+  - name: organization
+    label: 수여 기관
+    type: string
+  - name: period
+    label: 수상 연도 · 날짜
+    type: string
+  - name: status
+    label: 수상 · 선정 구분
+    type: string
+  - name: body
+    label: 상세 내용
+    type: rich-text
+  - name: image
+    label: 사진 · 대표 이미지
+    type: image
+  - name: source_url
+    label: 공개 자료 · 관련 링크
+    type: string
+  - name: source_label
+    label: 링크 설명
+    type: string
+  - name: visible
+    label: 공개
+    type: boolean
+    default: false
+- name: partners
+  label: 산학연 협력
+  type: file
+  path: _data/partners.yml
+  format: yaml
+  operations: false
+  list: true
+  fields:
+  - name: title
+    label: 제목
+    type: string
+    required: true
+  - name: summary
+    label: 목록용 요약
+    type: text
+  - name: partner
+    label: 협력 기관
+    type: string
+  - name: period
+    label: 협력 기간
+    type: string
+  - name: status
+    label: 협력 유형
+    type: string
+  - name: body
+    label: 상세 내용
+    type: rich-text
+  - name: image
+    label: 사진 · 대표 이미지
+    type: image
+  - name: source_url
+    label: 공개 자료 · 관련 링크
+    type: string
+  - name: source_label
+    label: 링크 설명
+    type: string
+  - name: visible
+    label: 공개
+    type: boolean
+    default: false
+- name: projects
+  label: 연구과제
+  type: file
+  path: _data/projects.yml
+  format: yaml
+  operations: false
+  list: true
+  fields:
+  - name: title
+    label: 제목
+    type: string
+    required: true
+  - name: summary
+    label: 목록용 요약
+    type: text
+  - name: organization
+    label: 지원 기관 · 사업명
+    type: string
+  - name: lead
+    label: 연구책임자
+    type: string
+  - name: period
+    label: 수행 기간
+    type: string
+  - name: status
+    label: 진행 상태
+    type: string
+  - name: body
+    label: 상세 내용
+    type: rich-text
+  - name: image
+    label: 사진 · 대표 이미지
+    type: image
+  - name: source_url
+    label: 공개 자료 · 관련 링크
+    type: string
+  - name: source_label
+    label: 링크 설명
+    type: string
+  - name: visible
+    label: 공개
+    type: boolean
+    default: false
+- name: facilities
+  label: 연구시설·장비
+  type: file
+  path: _data/facilities.yml
+  format: yaml
+  operations: false
+  list: true
+  fields:
+  - name: title
+    label: 제목
+    type: string
+    required: true
+  - name: summary
+    label: 목록용 요약
+    type: text
+  - name: model
+    label: 제조사 · 모델
+    type: string
+  - name: purpose
+    label: 주요 용도
+    type: text
+  - name: location
+    label: 위치
+    type: string
+  - name: contact
+    label: 이용 문의
+    type: string
+  - name: body
+    label: 상세 내용
+    type: rich-text
+  - name: image
+    label: 사진 · 대표 이미지
+    type: image
+  - name: source_url
+    label: 공개 자료 · 관련 링크
+    type: string
+  - name: source_label
+    label: 링크 설명
+    type: string
+  - name: visible
+    label: 공개
+    type: boolean
+    default: false
+- name: seminars
+  label: 세미나·행사
+  type: file
+  path: _data/seminars.yml
+  format: yaml
+  operations: false
+  list: true
+  fields:
+  - name: title
+    label: 제목
+    type: string
+    required: true
+  - name: summary
+    label: 목록용 요약
+    type: text
+  - name: speaker
+    label: 발표자 · 소속
+    type: string
+  - name: period
+    label: 일시
+    type: string
+  - name: location
+    label: 장소 · 온라인 링크 안내
+    type: string
+  - name: status
+    label: 예정 · 종료
+    type: string
+  - name: body
+    label: 상세 내용
+    type: rich-text
+  - name: image
+    label: 사진 · 대표 이미지
+    type: image
+  - name: source_url
+    label: 공개 자료 · 관련 링크
+    type: string
+  - name: source_label
+    label: 링크 설명
+    type: string
+  - name: visible
+    label: 공개
+    type: boolean
+    default: false
+- name: openings
+  label: 모집 안내
+  type: file
+  path: _data/openings.yml
+  format: yaml
+  operations: false
+  list: true
+  fields:
+  - name: title
+    label: 제목
+    type: string
+    required: true
+  - name: summary
+    label: 목록용 요약
+    type: text
+  - name: position
+    label: 모집 분야 · 구분
+    type: string
+  - name: period
+    label: 접수 기간
+    type: string
+  - name: requirements
+    label: 지원 요건
+    type: text
+  - name: contact
+    label: 지원 방법 · 문의
+    type: string
+  - name: status
+    label: 모집 중 · 마감
+    type: string
+  - name: body
+    label: 상세 내용
+    type: rich-text
+  - name: image
+    label: 사진 · 대표 이미지
+    type: image
+  - name: source_url
+    label: 공개 자료 · 관련 링크
+    type: string
+  - name: source_label
+    label: 링크 설명
+    type: string
+  - name: visible
+    label: 공개
+    type: boolean
+    default: false
+- name: home_layout
+  label: 홈 구성 · 순서 · 표시
+  type: file
+  path: _data/home_layout.yml
+  format: yaml
+  operations: false
+  fields:
+  - name: label
+    label: 관리용 이름
+    type: string
+    required: true
+  - name: kind
+    label: 섹션 종류
+    type: select
+    options:
+      values:
+      - value: hero
+        label: 첫 화면 · 대표 이미지
+      - value: shortcuts
+        label: 성과 바로가기
+      - value: intro
+        label: 연구실 소개
+      - value: stats
+        label: 공개 자료 집계
+      - value: research
+        label: 연구 소개
+      - value: impact
+        label: 기술이전 · 수상 · 협력
+      - value: infrastructure
+        label: 연구과제 · 시설 안내
+      - value: people
+        label: PI 미리보기
+      - value: publications
+        label: 논문 미리보기
+      - value: news
+        label: 소식 · 세미나 · 갤러리
+      - value: contact
+        label: 문의 · 모집 안내
+      - value: custom
+        label: 자유 섹션 · 이미지와 글
+    required: true
+    default: custom
+    description: 기본 섹션은 종류별로 한 번만 표시합니다. 자유 섹션은 여러 개 추가할 수 있습니다.
+  - name: order
+    label: 배치 순서 · 작은 숫자가 먼저
+    type: number
+    default: 50
+    required: true
+  - name: visible
+    label: 홈에 표시
+    type: boolean
+    default: false
+  - name: title
+    label: 제목 바꾸기 · 비우면 기존 제목
+    type: text
+    description: 바로가기·집계·시설 섹션에서는 입력한 경우에만 제목을 추가합니다.
+  - name: description
+    label: 소개 문장 바꾸기 · 선택
+    type: text
+  - name: count
+    label: 미리보기 개수 · PI / 논문 / 소식
+    type: number
+    default: 3
+    options:
+      min: 1
+      max: 12
+  - name: image
+    label: 자유 섹션 이미지
+    type: image
+  - name: image_position
+    label: 자유 섹션 이미지 위치
+    type: select
+    options:
+      values:
+      - value: right
+        label: 오른쪽
+      - value: left
+        label: 왼쪽
+    default: right
+  - name: body
+    label: 자유 섹션 본문
+    type: rich-text
+  - name: button_text
+    label: 자유 섹션 버튼 문구
+    type: string
+  - name: button_url
+    label: 자유 섹션 버튼 주소
+    type: string
+    description: '사이트 안: /research/ 또는 /pages/영문이름/ · 외부: https://로 시작하는 전체 주소'
+  list: true
+- name: navigation
+  label: 상단·하단 메뉴
+  type: file
+  path: _data/portal_navigation.yml
+  format: yaml
+  operations: false
+  fields:
+  - name: label
+    label: 메뉴 묶음 이름
+    type: string
+    required: true
+  - name: visible
+    label: 메뉴 묶음 표시
+    type: boolean
+    default: true
+  - name: items
+    label: 하위 메뉴
+    type: object
+    list: true
+    fields:
+    - name: label
+      label: 메뉴 이름
+      type: string
+      required: true
+    - name: visible
+      label: 이 메뉴 표시
+      type: boolean
+      default: true
+    - name: destination
+      label: 연결할 페이지
+      type: select
+      options:
+        values:
+        - value: custom
+          label: 직접 입력 · 아래 주소 사용
+        - value: /
+          label: 홈
+        - value: /about/
+          label: 연구실 소개
+        - value: /pi/
+          label: PI
+        - value: /people/
+          label: 구성원 · Alumni
+        - value: /research/
+          label: 연구 소개
+        - value: /projects/
+          label: 연구과제
+        - value: /facilities/
+          label: 시설 · 장비
+        - value: /publications/
+          label: 논문 · 특허
+        - value: /technology-transfer/
+          label: 기술이전
+        - value: /awards/
+          label: 수상 · 선정
+        - value: /collaborations/
+          label: 산학연 협력
+        - value: /news/
+          label: Media & News
+        - value: /seminars/
+          label: 세미나 · 행사
+        - value: /gallery/
+          label: Gallery
+        - value: /join/
+          label: 모집 안내
+        - value: /contact/
+          label: Contact
+      default: custom
+    - name: url
+      label: 직접 입력 주소
+      type: string
+      description: 직접 입력을 선택한 경우만 사용. /pages/영문이름/ 또는 https://...
+  list: true
+- name: editor_settings
+  label: 화면 스타일 · 로고
+  type: file
+  path: _data/editor_settings.yml
+  format: yaml
+  operations: false
+  fields:
+  - name: logo
+    label: 상단 로고 · 비우면 CEMT 기본 로고
+    type: image
+  - name: font_size
+    label: 글자 크기
+    type: select
+    options:
+      values:
+      - value: standard
+        label: 기본
+      - value: large
+        label: 조금 크게
+    default: standard
+  - name: spacing
+    label: 홈 섹션 간격
+    type: select
+    options:
+      values:
+      - value: comfortable
+        label: 기본 여유
+      - value: compact
+        label: 조금 촘촘하게
+      - value: airy
+        label: 더 여유롭게
+    default: comfortable
+  - name: roundness
+    label: 카드 모서리
+    type: select
+    options:
+      values:
+      - value: soft
+        label: 부드럽게
+      - value: square
+        label: 단정하게
+    default: soft
+  - name: hero_fit
+    label: 첫 화면 이미지 맞춤
+    type: select
+    options:
+      values:
+      - value: contain
+        label: 전체 그림 보이기
+      - value: cover
+        label: 영역 채우기 · 일부 잘림
+    default: contain
+  - name: default_animation
+    label: 기본 탄소·배터리 GIF 움직임
+    type: boolean
+    default: true
+    description: 제공된 기본 그래픽에만 적용합니다. 직접 올린 GIF는 정지 이미지로 교체해서 멈추세요.
+  - name: show_contact
+    label: 상단 문의 버튼 표시
+    type: boolean
+    default: true
+  - name: contact_label
+    label: 상단 문의 버튼 글자
+    type: string
+    default: 문의하기
+  - name: footer_note
+    label: 하단 추가 안내 문구
+    type: text
+- name: extra_pages
+  label: 추가 페이지
+  type: collection
+  path: _extra_pages
+  format: yaml-frontmatter
+  filename: '{primary}.md'
+  subfolders: false
+  view:
+    primary: slug
+    fields:
+    - title
+    - slug
+    - published
+  fields:
+  - name: title
+    label: 페이지 제목
+    type: string
+    required: true
+  - name: slug
+    label: 새 페이지 주소용 영문 이름
+    type: string
+    required: true
+    pattern:
+      regex: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+      message: '영문 소문자·숫자·하이픈만 입력하세요. 예: equipment-guide'
+    description: 처음 저장할 때 파일 이름이 됩니다. 생성 후 이 값만 바꿔도 기존 주소는 바뀌지 않습니다. 같은 이름을 중복 사용하지 마세요.
+  - name: summary
+    label: 페이지 소개
+    type: text
+  - name: image
+    label: 대표 이미지
+    type: image
+  - name: published
+    label: 공개
+    type: boolean
+    default: false
+  - name: body
+    label: 본문
+    type: rich-text
 settings:
   content:
     merge: true

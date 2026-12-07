@@ -2,6 +2,8 @@
 layout: default
 ---
 {% include page-heading.html title="Research" text=site.data.site.research_intro %}
-{% assign areas = site.data.research | where: 'visible', true %}
-{% if areas.size == 0 %}<div class="empty-state"><h2>리튬이차전지</h2><p>{{ site.data.site.research_empty | escape }}</p><a href="{{ '/publications/' | relative_url }}">공개된 연구성과 보기</a></div>{% endif %}
+<div class="research-overview"><figure class="simple-carbon-figure">{% include portal-artwork.html kind="research" %}</figure><div><p class="eyebrow">CARBON & ENERGY MATERIALS</p><h2>{{ site.data.portal.research_heading | escape | newline_to_br }}</h2><p>{{ site.data.site.research_intro | escape }}</p><div class="inline-links"><a href="{{ '/projects/' | relative_url }}">연구과제</a><a href="{{ '/facilities/' | relative_url }}">시설·장비</a></div></div></div>
+<div class="research-keywords"><p>{{ site.data.portal.research_note | escape }}</p><div><a href="{{ '/publications/' | relative_url }}?q=carbon">탄소 소재</a><a href="{{ '/publications/' | relative_url }}?q=Si">실리콘 복합 음극</a><a href="{{ '/publications/' | relative_url }}?q=solid">전고체전지 계면</a></div></div>
+{% assign areas = site.data.research | where: 'visible',true %}
+{% if areas.size == 0 %}<p class="research-pending">{{ site.data.site.research_empty | escape }}</p>{% endif %}
 {% for area in areas %}<article class="research-area">{% if area.image and area.image != '' %}<img src="{{ area.image | relative_url }}" alt="{{ area.title | escape }}" loading="lazy">{% endif %}<h2>{{ area.title | escape }}</h2><p>{{ area.summary | escape }}</p><div class="prose">{{ area.body | markdownify }}</div></article>{% endfor %}

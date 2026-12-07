@@ -1,0 +1,4 @@
+{% for item in include.items %}{% if item.visible != false %}
+{% assign target = item.destination %}{% if target == nil or target == '' or target == 'custom' %}{% assign target = item.url %}{% endif %}
+{% if target and target != '' %}<a href="{% include managed-url.html url=target %}" {% if page.url == target %}aria-current="page"{% endif %}>{{ item.label | escape }}</a>{% endif %}
+{% endif %}{% endfor %}

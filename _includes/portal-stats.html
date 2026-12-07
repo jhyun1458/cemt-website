@@ -1,0 +1,6 @@
+{% assign count_people = site.members | where_exp: 'm','m.published != false' | where_exp: 'm','m.group != "alumni"' %}
+{% assign count_pi = site.members | where_exp: 'm','m.published != false' | where: 'group','pi' %}
+{% assign count_papers = site.data.publications | where: 'visible',true | where: 'status','published' %}
+{% assign count_patents = site.data.patents | where: 'visible',true | where: 'status','출원' %}
+<div class="portal-stats"><div><strong>{{ count_people.size }}</strong><span>연구진·구성원</span></div><div><strong>{{ count_pi.size }}</strong><span>Principal investigators</span></div><div><strong>{{ count_papers.size }}</strong><span>공개 게재 논문</span></div><div><strong>{{ count_patents.size }}</strong><span>공개 특허 출원</span></div></div>
+<p class="stats-note">이 홈페이지에 공개된 자료 기준 · 전체 누적 실적과 다를 수 있습니다.</p>

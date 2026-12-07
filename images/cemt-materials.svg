@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="560" viewBox="0 0 640 560">
+<defs>
+<linearGradient id="sheet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#bde3e3"/><stop offset=".5" stop-color="#d6e8f3"/><stop offset="1" stop-color="#86bbc7"/></linearGradient>
+<linearGradient id="edge" x1="0" x2="1" y2="1"><stop stop-color="#76aebb"/><stop offset=".6" stop-color="#94c4c5"/><stop offset="1" stop-color="#477f98"/></linearGradient>
+<radialGradient id="orb" cx=".3" cy=".25" r=".75"><stop stop-color="#efffff"/><stop offset=".4" stop-color="#b5dfe2"/><stop offset="1" stop-color="#5899ac"/></radialGradient>
+<radialGradient id="orb2" cx=".3" cy=".25" r=".75"><stop stop-color="#fff"/><stop offset=".4" stop-color="#d5e8ec"/><stop offset="1" stop-color="#94aeba"/></radialGradient>
+<filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter>
+</defs>
+<ellipse cx="324" cy="437" rx="173" ry="27" fill="#316b76" opacity=".12" filter="url(#shadow)"/>
+<g transform="translate(320 361) rotate(-27) skewX(27) scale(1 .66)" opacity="0.48">
+<rect x="-175" y="-135" width="350" height="270" rx="17" fill="url(#sheet)" fill-opacity=".6" stroke="url(#edge)" stroke-width="1.4"/>
+<polygon points="-106.50,-82.00 -124.25,-71.75 -142.00,-82.00 -142.00,-102.50 -124.25,-112.75 -106.50,-102.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-71.00,-82.00 -88.75,-71.75 -106.50,-82.00 -106.50,-102.50 -88.75,-112.75 -71.00,-102.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-35.50,-82.00 -53.25,-71.75 -71.00,-82.00 -71.00,-102.50 -53.25,-112.75 -35.50,-102.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="0.00,-82.00 -17.75,-71.75 -35.50,-82.00 -35.50,-102.50 -17.75,-112.75 0.00,-102.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="35.50,-82.00 17.75,-71.75 -0.00,-82.00 -0.00,-102.50 17.75,-112.75 35.50,-102.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="71.00,-82.00 53.25,-71.75 35.50,-82.00 35.50,-102.50 53.25,-112.75 71.00,-102.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="106.50,-82.00 88.75,-71.75 71.00,-82.00 71.00,-102.50 88.75,-112.75 106.50,-102.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="142.00,-82.00 124.25,-71.75 106.50,-82.00 106.50,-102.50 124.25,-112.75 142.00,-102.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-124.25,-51.25 -142.00,-41.00 -159.75,-51.25 -159.75,-71.75 -142.00,-82.00 -124.25,-71.75" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-88.75,-51.25 -106.50,-41.00 -124.25,-51.25 -124.25,-71.75 -106.50,-82.00 -88.75,-71.75" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-53.25,-51.25 -71.00,-41.00 -88.75,-51.25 -88.75,-71.75 -71.00,-82.00 -53.25,-71.75" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-17.75,-51.25 -35.50,-41.00 -53.25,-51.25 -53.25,-71.75 -35.50,-82.00 -17.75,-71.75" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="17.75,-51.25 0.00,-41.00 -17.75,-51.25 -17.75,-71.75 -0.00,-82.00 17.75,-71.75" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="53.25,-51.25 35.50,-41.00 17.75,-51.25 17.75,-71.75 35.50,-82.00 53.25,-71.75" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="88.75,-51.25 71.00,-41.00 53.25,-51.25 53.25,-71.75 71.00,-82.00 88.75,-71.75" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="124.25,-51.25 106.50,-41.00 88.75,-51.25 88.75,-71.75 106.50,-82.00 124.25,-71.75" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="159.75,-51.25 142.00,-41.00 124.25,-51.25 124.25,-71.75 142.00,-82.00 159.75,-71.75" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-106.50,-20.50 -124.25,-10.25 -142.00,-20.50 -142.00,-41.00 -124.25,-51.25 -106.50,-41.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-71.00,-20.50 -88.75,-10.25 -106.50,-20.50 -106.50,-41.00 -88.75,-51.25 -71.00,-41.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-35.50,-20.50 -53.25,-10.25 -71.00,-20.50 -71.00,-41.00 -53.25,-51.25 -35.50,-41.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="0.00,-20.50 -17.75,-10.25 -35.50,-20.50 -35.50,-41.00 -17.75,-51.25 0.00,-41.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="35.50,-20.50 17.75,-10.25 -0.00,-20.50 -0.00,-41.00 17.75,-51.25 35.50,-41.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="71.00,-20.50 53.25,-10.25 35.50,-20.50 35.50,-41.00 53.25,-51.25 71.00,-41.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="106.50,-20.50 88.75,-10.25 71.00,-20.50 71.00,-41.00 88.75,-51.25 106.50,-41.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="142.00,-20.50 124.25,-10.25 106.50,-20.50 106.50,-41.00 124.25,-51.25 142.00,-41.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-124.25,10.25 -142.00,20.50 -159.75,10.25 -159.75,-10.25 -142.00,-20.50 -124.25,-10.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-88.75,10.25 -106.50,20.50 -124.25,10.25 -124.25,-10.25 -106.50,-20.50 -88.75,-10.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-53.25,10.25 -71.00,20.50 -88.75,10.25 -88.75,-10.25 -71.00,-20.50 -53.25,-10.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-17.75,10.25 -35.50,20.50 -53.25,10.25 -53.25,-10.25 -35.50,-20.50 -17.75,-10.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="17.75,10.25 0.00,20.50 -17.75,10.25 -17.75,-10.25 -0.00,-20.50 17.75,-10.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="53.25,10.25 35.50,20.50 17.75,10.25 17.75,-10.25 35.50,-20.50 53.25,-10.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="88.75,10.25 71.00,20.50 53.25,10.25 53.25,-10.25 71.00,-20.50 88.75,-10.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="124.25,10.25 106.50,20.50 88.75,10.25 88.75,-10.25 106.50,-20.50 124.25,-10.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="159.75,10.25 142.00,20.50 124.25,10.25 124.25,-10.25 142.00,-20.50 159.75,-10.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-106.50,41.00 -124.25,51.25 -142.00,41.00 -142.00,20.50 -124.25,10.25 -106.50,20.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-71.00,41.00 -88.75,51.25 -106.50,41.00 -106.50,20.50 -88.75,10.25 -71.00,20.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-35.50,41.00 -53.25,51.25 -71.00,41.00 -71.00,20.50 -53.25,10.25 -35.50,20.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="0.00,41.00 -17.75,51.25 -35.50,41.00 -35.50,20.50 -17.75,10.25 0.00,20.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="35.50,41.00 17.75,51.25 -0.00,41.00 -0.00,20.50 17.75,10.25 35.50,20.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="71.00,41.00 53.25,51.25 35.50,41.00 35.50,20.50 53.25,10.25 71.00,20.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="106.50,41.00 88.75,51.25 71.00,41.00 71.00,20.50 88.75,10.25 106.50,20.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="142.00,41.00 124.25,51.25 106.50,41.00 106.50,20.50 124.25,10.25 142.00,20.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-124.25,71.75 -142.00,82.00 -159.75,71.75 -159.75,51.25 -142.00,41.00 -124.25,51.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-88.75,71.75 -106.50,82.00 -124.25,71.75 -124.25,51.25 -106.50,41.00 -88.75,51.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-53.25,71.75 -71.00,82.00 -88.75,71.75 -88.75,51.25 -71.00,41.00 -53.25,51.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-17.75,71.75 -35.50,82.00 -53.25,71.75 -53.25,51.25 -35.50,41.00 -17.75,51.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="17.75,71.75 0.00,82.00 -17.75,71.75 -17.75,51.25 -0.00,41.00 17.75,51.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="53.25,71.75 35.50,82.00 17.75,71.75 17.75,51.25 35.50,41.00 53.25,51.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="88.75,71.75 71.00,82.00 53.25,71.75 53.25,51.25 71.00,41.00 88.75,51.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="124.25,71.75 106.50,82.00 88.75,71.75 88.75,51.25 106.50,41.00 124.25,51.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="159.75,71.75 142.00,82.00 124.25,71.75 124.25,51.25 142.00,41.00 159.75,51.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-106.50,102.50 -124.25,112.75 -142.00,102.50 -142.00,82.00 -124.25,71.75 -106.50,82.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-71.00,102.50 -88.75,112.75 -106.50,102.50 -106.50,82.00 -88.75,71.75 -71.00,82.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-35.50,102.50 -53.25,112.75 -71.00,102.50 -71.00,82.00 -53.25,71.75 -35.50,82.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="0.00,102.50 -17.75,112.75 -35.50,102.50 -35.50,82.00 -17.75,71.75 0.00,82.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="35.50,102.50 17.75,112.75 -0.00,102.50 -0.00,82.00 17.75,71.75 35.50,82.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="71.00,102.50 53.25,112.75 35.50,102.50 35.50,82.00 53.25,71.75 71.00,82.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="106.50,102.50 88.75,112.75 71.00,102.50 71.00,82.00 88.75,71.75 106.50,82.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="142.00,102.50 124.25,112.75 106.50,102.50 106.50,82.00 124.25,71.75 142.00,82.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+</g>
+<g transform="translate(320 300) rotate(-27) skewX(27) scale(1 .66)" opacity="0.7">
+<rect x="-175" y="-135" width="350" height="270" rx="17" fill="url(#sheet)" fill-opacity=".6" stroke="url(#edge)" stroke-width="1.4"/>
+<polygon points="-106.50,-82.00 -124.25,-71.75 -142.00,-82.00 -142.00,-102.50 -124.25,-112.75 -106.50,-102.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-71.00,-82.00 -88.75,-71.75 -106.50,-82.00 -106.50,-102.50 -88.75,-112.75 -71.00,-102.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-35.50,-82.00 -53.25,-71.75 -71.00,-82.00 -71.00,-102.50 -53.25,-112.75 -35.50,-102.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="0.00,-82.00 -17.75,-71.75 -35.50,-82.00 -35.50,-102.50 -17.75,-112.75 0.00,-102.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="35.50,-82.00 17.75,-71.75 -0.00,-82.00 -0.00,-102.50 17.75,-112.75 35.50,-102.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="71.00,-82.00 53.25,-71.75 35.50,-82.00 35.50,-102.50 53.25,-112.75 71.00,-102.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="106.50,-82.00 88.75,-71.75 71.00,-82.00 71.00,-102.50 88.75,-112.75 106.50,-102.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="142.00,-82.00 124.25,-71.75 106.50,-82.00 106.50,-102.50 124.25,-112.75 142.00,-102.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-124.25,-51.25 -142.00,-41.00 -159.75,-51.25 -159.75,-71.75 -142.00,-82.00 -124.25,-71.75" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-88.75,-51.25 -106.50,-41.00 -124.25,-51.25 -124.25,-71.75 -106.50,-82.00 -88.75,-71.75" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-53.25,-51.25 -71.00,-41.00 -88.75,-51.25 -88.75,-71.75 -71.00,-82.00 -53.25,-71.75" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-17.75,-51.25 -35.50,-41.00 -53.25,-51.25 -53.25,-71.75 -35.50,-82.00 -17.75,-71.75" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="17.75,-51.25 0.00,-41.00 -17.75,-51.25 -17.75,-71.75 -0.00,-82.00 17.75,-71.75" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="53.25,-51.25 35.50,-41.00 17.75,-51.25 17.75,-71.75 35.50,-82.00 53.25,-71.75" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="88.75,-51.25 71.00,-41.00 53.25,-51.25 53.25,-71.75 71.00,-82.00 88.75,-71.75" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="124.25,-51.25 106.50,-41.00 88.75,-51.25 88.75,-71.75 106.50,-82.00 124.25,-71.75" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="159.75,-51.25 142.00,-41.00 124.25,-51.25 124.25,-71.75 142.00,-82.00 159.75,-71.75" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-106.50,-20.50 -124.25,-10.25 -142.00,-20.50 -142.00,-41.00 -124.25,-51.25 -106.50,-41.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-71.00,-20.50 -88.75,-10.25 -106.50,-20.50 -106.50,-41.00 -88.75,-51.25 -71.00,-41.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-35.50,-20.50 -53.25,-10.25 -71.00,-20.50 -71.00,-41.00 -53.25,-51.25 -35.50,-41.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="0.00,-20.50 -17.75,-10.25 -35.50,-20.50 -35.50,-41.00 -17.75,-51.25 0.00,-41.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="35.50,-20.50 17.75,-10.25 -0.00,-20.50 -0.00,-41.00 17.75,-51.25 35.50,-41.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="71.00,-20.50 53.25,-10.25 35.50,-20.50 35.50,-41.00 53.25,-51.25 71.00,-41.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="106.50,-20.50 88.75,-10.25 71.00,-20.50 71.00,-41.00 88.75,-51.25 106.50,-41.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="142.00,-20.50 124.25,-10.25 106.50,-20.50 106.50,-41.00 124.25,-51.25 142.00,-41.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-124.25,10.25 -142.00,20.50 -159.75,10.25 -159.75,-10.25 -142.00,-20.50 -124.25,-10.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-88.75,10.25 -106.50,20.50 -124.25,10.25 -124.25,-10.25 -106.50,-20.50 -88.75,-10.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-53.25,10.25 -71.00,20.50 -88.75,10.25 -88.75,-10.25 -71.00,-20.50 -53.25,-10.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-17.75,10.25 -35.50,20.50 -53.25,10.25 -53.25,-10.25 -35.50,-20.50 -17.75,-10.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="17.75,10.25 0.00,20.50 -17.75,10.25 -17.75,-10.25 -0.00,-20.50 17.75,-10.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="53.25,10.25 35.50,20.50 17.75,10.25 17.75,-10.25 35.50,-20.50 53.25,-10.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="88.75,10.25 71.00,20.50 53.25,10.25 53.25,-10.25 71.00,-20.50 88.75,-10.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="124.25,10.25 106.50,20.50 88.75,10.25 88.75,-10.25 106.50,-20.50 124.25,-10.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="159.75,10.25 142.00,20.50 124.25,10.25 124.25,-10.25 142.00,-20.50 159.75,-10.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-106.50,41.00 -124.25,51.25 -142.00,41.00 -142.00,20.50 -124.25,10.25 -106.50,20.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-71.00,41.00 -88.75,51.25 -106.50,41.00 -106.50,20.50 -88.75,10.25 -71.00,20.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-35.50,41.00 -53.25,51.25 -71.00,41.00 -71.00,20.50 -53.25,10.25 -35.50,20.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="0.00,41.00 -17.75,51.25 -35.50,41.00 -35.50,20.50 -17.75,10.25 0.00,20.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="35.50,41.00 17.75,51.25 -0.00,41.00 -0.00,20.50 17.75,10.25 35.50,20.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="71.00,41.00 53.25,51.25 35.50,41.00 35.50,20.50 53.25,10.25 71.00,20.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="106.50,41.00 88.75,51.25 71.00,41.00 71.00,20.50 88.75,10.25 106.50,20.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="142.00,41.00 124.25,51.25 106.50,41.00 106.50,20.50 124.25,10.25 142.00,20.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-124.25,71.75 -142.00,82.00 -159.75,71.75 -159.75,51.25 -142.00,41.00 -124.25,51.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-88.75,71.75 -106.50,82.00 -124.25,71.75 -124.25,51.25 -106.50,41.00 -88.75,51.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-53.25,71.75 -71.00,82.00 -88.75,71.75 -88.75,51.25 -71.00,41.00 -53.25,51.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-17.75,71.75 -35.50,82.00 -53.25,71.75 -53.25,51.25 -35.50,41.00 -17.75,51.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="17.75,71.75 0.00,82.00 -17.75,71.75 -17.75,51.25 -0.00,41.00 17.75,51.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="53.25,71.75 35.50,82.00 17.75,71.75 17.75,51.25 35.50,41.00 53.25,51.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="88.75,71.75 71.00,82.00 53.25,71.75 53.25,51.25 71.00,41.00 88.75,51.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="124.25,71.75 106.50,82.00 88.75,71.75 88.75,51.25 106.50,41.00 124.25,51.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="159.75,71.75 142.00,82.00 124.25,71.75 124.25,51.25 142.00,41.00 159.75,51.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-106.50,102.50 -124.25,112.75 -142.00,102.50 -142.00,82.00 -124.25,71.75 -106.50,82.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-71.00,102.50 -88.75,112.75 -106.50,102.50 -106.50,82.00 -88.75,71.75 -71.00,82.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-35.50,102.50 -53.25,112.75 -71.00,102.50 -71.00,82.00 -53.25,71.75 -35.50,82.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="0.00,102.50 -17.75,112.75 -35.50,102.50 -35.50,82.00 -17.75,71.75 0.00,82.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="35.50,102.50 17.75,112.75 -0.00,102.50 -0.00,82.00 17.75,71.75 35.50,82.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="71.00,102.50 53.25,112.75 35.50,102.50 35.50,82.00 53.25,71.75 71.00,82.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="106.50,102.50 88.75,112.75 71.00,102.50 71.00,82.00 88.75,71.75 106.50,82.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="142.00,102.50 124.25,112.75 106.50,102.50 106.50,82.00 124.25,71.75 142.00,82.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+</g>
+<g transform="translate(320 236) rotate(-27) skewX(27) scale(1 .66)" opacity="1">
+<rect x="-175" y="-135" width="350" height="270" rx="17" fill="url(#sheet)" fill-opacity=".6" stroke="url(#edge)" stroke-width="1.4"/>
+<polygon points="-106.50,-82.00 -124.25,-71.75 -142.00,-82.00 -142.00,-102.50 -124.25,-112.75 -106.50,-102.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-71.00,-82.00 -88.75,-71.75 -106.50,-82.00 -106.50,-102.50 -88.75,-112.75 -71.00,-102.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-35.50,-82.00 -53.25,-71.75 -71.00,-82.00 -71.00,-102.50 -53.25,-112.75 -35.50,-102.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="0.00,-82.00 -17.75,-71.75 -35.50,-82.00 -35.50,-102.50 -17.75,-112.75 0.00,-102.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="35.50,-82.00 17.75,-71.75 -0.00,-82.00 -0.00,-102.50 17.75,-112.75 35.50,-102.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="71.00,-82.00 53.25,-71.75 35.50,-82.00 35.50,-102.50 53.25,-112.75 71.00,-102.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="106.50,-82.00 88.75,-71.75 71.00,-82.00 71.00,-102.50 88.75,-112.75 106.50,-102.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="142.00,-82.00 124.25,-71.75 106.50,-82.00 106.50,-102.50 124.25,-112.75 142.00,-102.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-124.25,-51.25 -142.00,-41.00 -159.75,-51.25 -159.75,-71.75 -142.00,-82.00 -124.25,-71.75" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-88.75,-51.25 -106.50,-41.00 -124.25,-51.25 -124.25,-71.75 -106.50,-82.00 -88.75,-71.75" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-53.25,-51.25 -71.00,-41.00 -88.75,-51.25 -88.75,-71.75 -71.00,-82.00 -53.25,-71.75" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-17.75,-51.25 -35.50,-41.00 -53.25,-51.25 -53.25,-71.75 -35.50,-82.00 -17.75,-71.75" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="17.75,-51.25 0.00,-41.00 -17.75,-51.25 -17.75,-71.75 -0.00,-82.00 17.75,-71.75" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="53.25,-51.25 35.50,-41.00 17.75,-51.25 17.75,-71.75 35.50,-82.00 53.25,-71.75" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="88.75,-51.25 71.00,-41.00 53.25,-51.25 53.25,-71.75 71.00,-82.00 88.75,-71.75" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="124.25,-51.25 106.50,-41.00 88.75,-51.25 88.75,-71.75 106.50,-82.00 124.25,-71.75" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="159.75,-51.25 142.00,-41.00 124.25,-51.25 124.25,-71.75 142.00,-82.00 159.75,-71.75" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-106.50,-20.50 -124.25,-10.25 -142.00,-20.50 -142.00,-41.00 -124.25,-51.25 -106.50,-41.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-71.00,-20.50 -88.75,-10.25 -106.50,-20.50 -106.50,-41.00 -88.75,-51.25 -71.00,-41.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-35.50,-20.50 -53.25,-10.25 -71.00,-20.50 -71.00,-41.00 -53.25,-51.25 -35.50,-41.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="0.00,-20.50 -17.75,-10.25 -35.50,-20.50 -35.50,-41.00 -17.75,-51.25 0.00,-41.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="35.50,-20.50 17.75,-10.25 -0.00,-20.50 -0.00,-41.00 17.75,-51.25 35.50,-41.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="71.00,-20.50 53.25,-10.25 35.50,-20.50 35.50,-41.00 53.25,-51.25 71.00,-41.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="106.50,-20.50 88.75,-10.25 71.00,-20.50 71.00,-41.00 88.75,-51.25 106.50,-41.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="142.00,-20.50 124.25,-10.25 106.50,-20.50 106.50,-41.00 124.25,-51.25 142.00,-41.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-124.25,10.25 -142.00,20.50 -159.75,10.25 -159.75,-10.25 -142.00,-20.50 -124.25,-10.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-88.75,10.25 -106.50,20.50 -124.25,10.25 -124.25,-10.25 -106.50,-20.50 -88.75,-10.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-53.25,10.25 -71.00,20.50 -88.75,10.25 -88.75,-10.25 -71.00,-20.50 -53.25,-10.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-17.75,10.25 -35.50,20.50 -53.25,10.25 -53.25,-10.25 -35.50,-20.50 -17.75,-10.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="17.75,10.25 0.00,20.50 -17.75,10.25 -17.75,-10.25 -0.00,-20.50 17.75,-10.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="53.25,10.25 35.50,20.50 17.75,10.25 17.75,-10.25 35.50,-20.50 53.25,-10.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="88.75,10.25 71.00,20.50 53.25,10.25 53.25,-10.25 71.00,-20.50 88.75,-10.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="124.25,10.25 106.50,20.50 88.75,10.25 88.75,-10.25 106.50,-20.50 124.25,-10.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="159.75,10.25 142.00,20.50 124.25,10.25 124.25,-10.25 142.00,-20.50 159.75,-10.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-106.50,41.00 -124.25,51.25 -142.00,41.00 -142.00,20.50 -124.25,10.25 -106.50,20.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-71.00,41.00 -88.75,51.25 -106.50,41.00 -106.50,20.50 -88.75,10.25 -71.00,20.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-35.50,41.00 -53.25,51.25 -71.00,41.00 -71.00,20.50 -53.25,10.25 -35.50,20.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="0.00,41.00 -17.75,51.25 -35.50,41.00 -35.50,20.50 -17.75,10.25 0.00,20.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="35.50,41.00 17.75,51.25 -0.00,41.00 -0.00,20.50 17.75,10.25 35.50,20.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="71.00,41.00 53.25,51.25 35.50,41.00 35.50,20.50 53.25,10.25 71.00,20.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="106.50,41.00 88.75,51.25 71.00,41.00 71.00,20.50 88.75,10.25 106.50,20.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="142.00,41.00 124.25,51.25 106.50,41.00 106.50,20.50 124.25,10.25 142.00,20.50" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-124.25,71.75 -142.00,82.00 -159.75,71.75 -159.75,51.25 -142.00,41.00 -124.25,51.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-88.75,71.75 -106.50,82.00 -124.25,71.75 -124.25,51.25 -106.50,41.00 -88.75,51.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-53.25,71.75 -71.00,82.00 -88.75,71.75 -88.75,51.25 -71.00,41.00 -53.25,51.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-17.75,71.75 -35.50,82.00 -53.25,71.75 -53.25,51.25 -35.50,41.00 -17.75,51.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="17.75,71.75 0.00,82.00 -17.75,71.75 -17.75,51.25 -0.00,41.00 17.75,51.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="53.25,71.75 35.50,82.00 17.75,71.75 17.75,51.25 35.50,41.00 53.25,51.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="88.75,71.75 71.00,82.00 53.25,71.75 53.25,51.25 71.00,41.00 88.75,51.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="124.25,71.75 106.50,82.00 88.75,71.75 88.75,51.25 106.50,41.00 124.25,51.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="159.75,71.75 142.00,82.00 124.25,71.75 124.25,51.25 142.00,41.00 159.75,51.25" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-106.50,102.50 -124.25,112.75 -142.00,102.50 -142.00,82.00 -124.25,71.75 -106.50,82.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-71.00,102.50 -88.75,112.75 -106.50,102.50 -106.50,82.00 -88.75,71.75 -71.00,82.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="-35.50,102.50 -53.25,112.75 -71.00,102.50 -71.00,82.00 -53.25,71.75 -35.50,82.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="0.00,102.50 -17.75,112.75 -35.50,102.50 -35.50,82.00 -17.75,71.75 0.00,82.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="35.50,102.50 17.75,112.75 -0.00,102.50 -0.00,82.00 17.75,71.75 35.50,82.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="71.00,102.50 53.25,112.75 35.50,102.50 35.50,82.00 53.25,71.75 71.00,82.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="106.50,102.50 88.75,112.75 71.00,102.50 71.00,82.00 88.75,71.75 106.50,82.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+<polygon points="142.00,102.50 124.25,112.75 106.50,102.50 106.50,82.00 124.25,71.75 142.00,82.00" fill="none" stroke="url(#edge)" stroke-width="1.05" opacity=".7"/>
+</g>
+<circle cx="454" cy="125" r="36" fill="url(#orb)"/>
+<circle cx="168" cy="367" r="23" fill="url(#orb2)"/>
+<circle cx="481" cy="351" r="12" fill="url(#orb)"/>
+<path d="M145 162c-24 62 7 171 103 227m157-277c73 25 122 107 107 174" stroke="#a9c5cb" stroke-width="1" fill="none" stroke-dasharray="3 8" opacity=".7"/>
+</svg>

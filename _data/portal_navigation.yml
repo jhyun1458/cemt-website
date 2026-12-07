@@ -1,0 +1,40 @@
+- label: 연구실
+  items:
+  - label: 연구실 소개
+    url: /about/
+  - label: PI
+    url: /pi/
+  - label: 구성원 · Alumni
+    url: /people/
+- label: 연구
+  items:
+  - label: 연구 소개
+    url: /research/
+  - label: 연구과제
+    url: /projects/
+  - label: 시설 · 장비
+    url: /facilities/
+- label: 연구성과
+  items:
+  - label: 논문 · 특허
+    url: /publications/
+  - label: 기술이전
+    url: /technology-transfer/
+  - label: 수상 · 선정
+    url: /awards/
+  - label: 산학연 협력
+    url: /collaborations/
+- label: 소식
+  items:
+  - label: Media & News
+    url: /news/
+  - label: 세미나 · 행사
+    url: /seminars/
+  - label: Gallery
+    url: /gallery/
+- label: 함께하기
+  items:
+  - label: 모집 안내
+    url: /join/
+  - label: Contact
+    url: /contact/
