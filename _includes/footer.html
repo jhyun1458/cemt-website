@@ -1,0 +1,5 @@
+<footer class="cemt-footer">
+<div><strong>{{ site.data.site.name | escape }}</strong><p>{{ site.data.site.full_name | escape }}<br>{{ site.data.site.affiliation | escape }}</p></div>
+<div class="footer-links"><a href="{{ '/contact/' | relative_url }}">Contact</a>{% if site.data.site.source_url and site.data.site.source_url != '' %}<a href="{{ site.data.site.source_url | escape }}">Google Sites</a>{% endif %}<a href="https://github.com/greenelab/lab-website-template">Built with Greene Lab Website Template</a></div>
+<small>© {{ site.time | date: '%Y' }} {{ site.data.site.name | escape }}</small>
+</footer>

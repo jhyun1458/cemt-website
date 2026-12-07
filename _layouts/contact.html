@@ -1,0 +1,9 @@
+---
+layout: default
+---
+{% include page-heading.html title="Contact" text=site.data.site.full_name %}
+<div class="contact-panel"><h2>{{ site.data.site.affiliation_ko | escape }}</h2><p>{{ site.data.site.contact_note | escape }}</p>
+{% if site.data.site.email and site.data.site.email != '' %}<p><strong>Email</strong><br><a href="mailto:{{ site.data.site.email | escape }}">{{ site.data.site.email | escape }}</a></p>{% endif %}
+{% if site.data.site.phone and site.data.site.phone != '' %}<p><strong>전화</strong><br>{{ site.data.site.phone | escape }}</p>{% endif %}
+{% if site.data.site.address and site.data.site.address != '' %}<p><strong>주소</strong><br>{{ site.data.site.address | escape }}</p>{% endif %}
+<div class="inline-links"><a href="{{ '/pi/' | relative_url }}">연구자별 연락처</a>{% if site.data.site.map_url and site.data.site.map_url != '' %}<a href="{{ site.data.site.map_url | escape }}">지도 보기</a>{% endif %}</div></div>

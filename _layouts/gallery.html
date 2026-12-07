@@ -1,0 +1,7 @@
+---
+layout: default
+---
+{% include page-heading.html title="Gallery" text="연구실의 순간들" %}
+{% assign photos = site.data.gallery | where: 'visible', true %}
+{% if photos.size == 0 %}<p class="empty-state">{{ site.data.site.gallery_empty | escape }}</p>{% endif %}
+<div class="gallery-grid">{% for p in photos %}<figure><a href="{{ p.image | relative_url }}"><img src="{{ p.image | relative_url }}" alt="{{ p.alt | default: p.title | escape }}" loading="lazy"></a><figcaption><strong>{{ p.title | escape }}</strong>{% if p.date and p.date != '' %}<span>{{ p.date | escape }}</span>{% endif %}<p>{{ p.caption | escape }}</p></figcaption></figure>{% endfor %}</div>

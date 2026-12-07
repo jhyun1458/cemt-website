@@ -1,0 +1,8 @@
+---
+layout: default
+---
+<p class="breadcrumb"><a href="{{ '/news/' | relative_url }}">전체 소식</a></p>
+{% include page-heading.html title=page.title eyebrow="MEDIA & NEWS" %}
+{% if page.published_date and page.published_date != '' %}<p>{{ page.published_date | date: '%Y.%m.%d' }}</p>{% endif %}
+{% if page.image and page.image != '' %}<img class="news-cover" src="{{ page.image | relative_url }}" alt="{{ page.title | escape }}">{% endif %}
+<div class="prose">{{ content }}</div>{% if page.external_url and page.external_url != '' %}<p><a class="action primary" href="{{ page.external_url | escape }}">보도자료 원문 보기</a></p>{% endif %}

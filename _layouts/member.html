@@ -1,0 +1,5 @@
+---
+layout: default
+---
+<p class="breadcrumb"><a href="{% if page.group == 'pi' %}{{ '/pi/' | relative_url }}{% else %}{{ '/people/' | relative_url }}{% endif %}">구성원 목록</a></p>
+<div class="profile-layout"><div class="profile-portrait">{% if page.image and page.image != '' %}<img src="{{ page.image | relative_url }}" alt="{{ page.name | escape }}">{% else %}<span class="person-initial">{{ page.english_name | slice: 0 }}</span>{% endif %}</div><div><p class="eyebrow">{% if page.group == 'pi' %}PRINCIPAL INVESTIGATOR{% else %}TEAM MEMBER{% endif %}</p><h1>{{ page.name | escape }}</h1><p class="english-name">{{ page.english_name | escape }}</p><p>{{ page.position | escape }}<br>{{ page.affiliation | escape }}</p><div class="inline-links">{% if page.email and page.email != '' %}<a href="mailto:{{ page.email | escape }}">{{ page.email | escape }}</a>{% endif %}{% if page.scholar and page.scholar != '' %}<a href="{{ page.scholar | escape }}">Google Scholar</a>{% endif %}</div><div class="prose">{{ content }}</div></div></div>

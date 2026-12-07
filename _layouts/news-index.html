@@ -1,0 +1,6 @@
+---
+layout: default
+---
+{% include page-heading.html title="Media & News" text="연구 소식과 언론 보도" %}
+{% assign posts = site.news | where_exp: 'n', 'n.published != false' | sort: 'order' %}
+<div class="news-list">{% for n in posts %}<article>{% if n.image and n.image != '' %}<img src="{{ n.image | relative_url }}" alt="{{ n.title | escape }}" loading="lazy">{% endif %}<div>{% if n.published_date and n.published_date != '' %}<p class="eyebrow">{{ n.published_date | date: '%Y.%m.%d' }}</p>{% endif %}<h2><a href="{{ n.url | relative_url }}">{{ n.title | escape }}</a></h2><p>{{ n.summary | escape }}</p><div class="inline-links"><a href="{{ n.url | relative_url }}">자세히 보기</a>{% if n.external_url and n.external_url != '' %}<a href="{{ n.external_url | escape }}">원문 보기</a>{% endif %}</div></div></article>{% endfor %}</div>

@@ -1,0 +1,18 @@
+---
+layout: default
+---
+{% include page-heading.html title="Publications" text="Journal articles & patent applications" %}
+<div class="inline-links section-nav"><a href="#journal">Journal</a><a href="#in-progress">In progress</a><a href="#patents">Patents</a></div>
+<div class="search-control"><label for="publication-search">제목·저자·연도 검색</label><input type="search" id="publication-search" placeholder="예: silicon, Nam, 2026" autocomplete="off"><p id="search-status" role="status" aria-live="polite"></p></div>
+{% assign papers = site.data.publications | where: 'visible', true %}
+<h2 id="journal">Journal articles</h2>
+{% assign published = papers | where: 'status', 'published' %}
+{% assign years = published | group_by: 'year' | sort: 'name' | reverse %}
+{% for year in years %}<div class="year-group"><h3 class="year-heading">{{ year.name }}</h3>{% for p in year.items %}{% include publication.html paper=p %}{% endfor %}</div>{% endfor %}
+<h2 id="in-progress">In progress</h2>
+{% assign pending = papers | where_exp: 'p', 'p.status != "published"' %}
+{% if pending.size == 0 %}<p>등록된 항목이 없습니다.</p>{% endif %}
+{% for p in pending %}{% include publication.html paper=p %}{% endfor %}
+<h2 id="patents">Patents</h2>
+{% assign patents = site.data.patents | where: 'visible', true %}
+{% for p in patents %}<article class="publication" data-search-item><div><p class="paper-meta">{{ p.date }} · {{ p.status | escape }}</p><h3>{% if p.link and p.link != '' %}<a href="{{ p.link | escape }}">{{ p.title | escape }}</a>{% else %}{{ p.title | escape }}{% endif %}</h3><p>{{ p.status | escape }}번호: {{ p.number | escape }}</p></div></article>{% endfor %}

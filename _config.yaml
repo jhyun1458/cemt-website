@@ -1,0 +1,64 @@
+title: CEMT
+subtitle: Carbon & Energy Storage Materials Team
+description: Carbon & Energy Storage Materials Team at Korea Electrotechnology Research Institute.
+header: ''
+footer: ''
+proofer: false
+links: {}
+defaults:
+- scope:
+    path: ''
+  values:
+    layout: default
+- scope:
+    type: members
+  values:
+    layout: member
+- scope:
+    type: news
+  values:
+    layout: news
+collections:
+  members:
+    output: true
+    permalink: /members/:name/
+  news:
+    output: true
+    permalink: /news/:name/
+plugins:
+- jekyll-spaceship
+- jekyll-sitemap
+- jekyll-redirect-from
+- jekyll-feed
+- jekyll-last-modified-at
+highlighter: rouge
+theme: null
+sass:
+  sass_dir: _styles
+include:
+- _styles
+- _scripts
+exclude:
+- README.md
+- LICENSE.md
+- CITATION.cff
+- docs
+- scripts
+- Gemfile
+- Gemfile.lock
+- vendor
+- node_modules
+- .bundle
+- .github
+- .pages.yml
+- tools
+- tests
+jekyll-spaceship:
+  mathjax-processor:
+    src:
+    - https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js
+lang: ko
+timezone: Asia/Seoul
+url: ''
+baseurl: ''
+strict_front_matter: true

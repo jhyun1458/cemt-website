@@ -1,0 +1,332 @@
+media:
+  input: images/uploads
+  output: /images/uploads
+content:
+- name: site
+  label: 기본 정보 · 첫 화면 · 연락처
+  type: file
+  path: _data/site.yml
+  format: yaml
+  operations: false
+  fields:
+  - name: name
+    label: 팀 약칭
+    type: string
+    required: true
+  - name: full_name
+    label: 팀 영문 전체 이름
+    type: string
+    required: true
+  - name: affiliation
+    label: 영문 소속
+    type: string
+  - name: affiliation_ko
+    label: 한글 소속
+    type: string
+  - name: hero_heading
+    label: 첫 화면 제목
+    type: text
+  - name: intro
+    label: 첫 화면 소개
+    type: text
+  - name: hero_image
+    label: 첫 화면 대표 이미지
+    type: image
+    description: Media에서 업로드하거나 선택하세요. 비워 두어도 됩니다.
+  - name: source_url
+    label: 기존 Google Sites 주소
+    type: string
+  - name: email
+    label: 대표 이메일
+    type: string
+    description: 확인된 대표 이메일이 있을 때 입력하세요.
+  - name: phone
+    label: 대표 전화
+    type: string
+  - name: address
+    label: 주소
+    type: text
+  - name: map_url
+    label: 지도 URL
+    type: string
+  - name: contact_note
+    label: 연락처 안내
+    type: text
+  - name: research_intro
+    label: 연구 소개
+    type: text
+  - name: research_empty
+    label: 연구 상세 소개 준비 문구
+    type: string
+  - name: alumni_empty
+    label: Alumni 빈 목록 문구
+    type: string
+  - name: gallery_empty
+    label: Gallery 빈 목록 문구
+    type: string
+- name: members
+  label: PI · 구성원 · Alumni
+  type: collection
+  path: _members
+  format: yaml-frontmatter
+  filename: '{primary}.md'
+  subfolders: false
+  view:
+    primary: english_name
+    fields:
+    - name
+    - english_name
+    - group
+    - published
+    default:
+      sort: order
+      order: asc
+  fields:
+  - name: name
+    label: 한글 이름
+    type: string
+    required: true
+  - name: english_name
+    label: 영문 이름
+    type: string
+    required: true
+  - name: group
+    label: 구분
+    type: select
+    required: true
+    default: current
+    options:
+      values:
+      - value: pi
+        label: PI
+      - value: current
+        label: 현재 구성원
+      - value: alumni
+        label: Alumni
+  - name: position
+    label: 직책 · 학위 과정 · 재직 기간
+    type: string
+  - name: affiliation
+    label: 소속 센터
+    type: string
+  - name: email
+    label: 이메일
+    type: string
+  - name: scholar
+    label: Google Scholar 전체 URL
+    type: string
+  - name: image
+    label: 사진 / 그림
+    type: image
+    description: Media에서 업로드하거나 선택하세요. 비워 두어도 됩니다.
+  - name: order
+    label: 표시 순서 (작을수록 위)
+    type: number
+    default: 50
+  - name: published
+    label: 공개
+    type: boolean
+    default: false
+  - &id002
+    name: source_url
+    label: 기존 내용 출처
+    type: string
+    description: 이전 홈페이지의 출처 기록입니다. 신규 작성 시 비워 두어도 됩니다.
+  - name: body
+    label: 상세 소개
+    type: rich-text
+- name: research
+  label: 연구 소개 · 작성 틀
+  type: file
+  path: _data/research.yml
+  format: yaml
+  operations: false
+  fields:
+  - name: title
+    label: 연구 주제
+    type: string
+    required: true
+  - name: summary
+    label: 요약
+    type: text
+  - name: body
+    label: 상세 설명
+    type: rich-text
+  - name: image
+    label: 사진 / 그림
+    type: image
+    description: Media에서 업로드하거나 선택하세요. 비워 두어도 됩니다.
+  - &id001
+    name: visible
+    label: 공개
+    type: boolean
+    default: false
+  list: true
+- name: publications
+  label: 논문
+  type: file
+  path: _data/publications.yml
+  format: yaml
+  operations: false
+  fields:
+  - name: title
+    label: 논문 제목
+    type: string
+    required: true
+  - name: authors
+    label: 저자 (원문 순서)
+    type: text
+    required: true
+  - name: venue
+    label: 학술지 · 권 · 페이지 / 논문번호
+    type: string
+  - name: year
+    label: 원문 표기 연도
+    type: number
+    required: true
+  - name: status
+    label: 게재 상태
+    type: select
+    required: true
+    default: revision
+    options:
+      values:
+      - value: published
+        label: 게재 완료
+      - value: revision
+        label: 심사 / 수정 중
+      - value: accepted
+        label: 게재 승인
+      - value: preprint
+        label: Preprint
+  - name: link
+    label: 논문 / DOI 전체 URL
+    type: string
+    description: 확인된 https://doi.org/... 또는 출판사 링크만 입력하세요.
+  - name: image
+    label: 사진 / 그림
+    type: image
+    description: Media에서 업로드하거나 선택하세요. 비워 두어도 됩니다.
+  - name: note
+    label: '추가 표기 (예: Selected as Front Cover)'
+    type: string
+  - *id001
+  - *id002
+  list: true
+- name: patents
+  label: 특허
+  type: file
+  path: _data/patents.yml
+  format: yaml
+  operations: false
+  fields:
+  - name: title
+    label: 특허 제목
+    type: string
+    required: true
+  - name: number
+    label: 출원 / 등록 번호
+    type: string
+    required: true
+  - name: date
+    label: 출원 / 등록일
+    type: date
+    options:
+      format: yyyy-MM-dd
+    default: ''
+  - name: status
+    label: 상태
+    type: select
+    default: 출원
+    options:
+      values:
+      - 출원
+      - 등록
+  - name: link
+    label: 확인된 특허 URL
+    type: string
+  - *id001
+  - *id002
+  list: true
+- name: news
+  label: Media & News
+  type: collection
+  path: _news
+  format: yaml-frontmatter
+  filename: '{primary}.md'
+  subfolders: false
+  view:
+    primary: title
+    fields:
+    - title
+    - published_date
+    - published
+    default:
+      sort: order
+      order: asc
+  fields:
+  - name: title
+    label: 제목
+    type: string
+    required: true
+  - name: summary
+    label: 목록용 요약
+    type: text
+  - name: published_date
+    label: 발표일 (확인될 때만)
+    type: date
+    default: ''
+    options:
+      format: yyyy-MM-dd
+  - name: external_url
+    label: 보도자료 원문 URL
+    type: string
+  - name: image
+    label: 사진 / 그림
+    type: image
+    description: Media에서 업로드하거나 선택하세요. 비워 두어도 됩니다.
+  - name: order
+    label: 표시 순서 (작을수록 위)
+    type: number
+    default: 1
+  - name: published
+    label: 공개
+    type: boolean
+    default: false
+  - *id002
+  - name: body
+    label: 본문
+    type: rich-text
+- name: gallery
+  label: Gallery
+  type: file
+  path: _data/gallery.yml
+  format: yaml
+  operations: false
+  fields:
+  - name: title
+    label: 사진 제목
+    type: string
+    required: true
+  - name: image
+    label: 사진
+    type: image
+    required: true
+  - name: alt
+    label: 사진 설명 (접근성)
+    type: string
+    required: true
+  - name: caption
+    label: 사진 설명
+    type: text
+  - name: date
+    label: 촬영일
+    type: date
+    default: ''
+    options:
+      format: yyyy-MM-dd
+  - *id001
+  list: true
+settings:
+  content:
+    merge: true

@@ -1,0 +1,11 @@
+<header class="cemt-header">
+<a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.data.site.name | escape }} 홈">
+<img src="{{ '/images/cemt-mark.svg' | relative_url }}" width="38" height="38" alt="">
+<span><strong>{{ site.data.site.name | escape }}</strong><small>{{ site.data.site.affiliation_ko | escape }}</small></span>
+</a>
+<button class="menu-button" type="button" aria-controls="site-nav" aria-expanded="false">메뉴</button>
+<nav id="site-nav" aria-label="주 메뉴">
+{% assign navpages = site.pages | where_exp: 'p', 'p.nav' | sort: 'nav.order' %}
+{% for p in navpages %}<a href="{{ p.url | relative_url }}" {% if page.url == p.url %}aria-current="page"{% endif %}>{{ p.title | escape }}</a>{% endfor %}
+</nav>
+</header>

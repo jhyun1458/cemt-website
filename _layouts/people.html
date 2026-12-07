@@ -1,0 +1,16 @@
+---
+layout: default
+---
+{% include page-heading.html title=page.title text="Carbon & Energy Storage Materials Team" %}
+{% if page.group == 'pi' %}
+{% assign people = site.members | where: 'group', 'pi' | where_exp: 'm', 'm.published != false' | sort: 'order' %}
+{% assign groups = people | group_by: 'affiliation' %}
+{% for group in groups %}<h2 class="group-title">{{ group.name | escape }}</h2><div class="people-grid">{% for m in group.items %}{% include member-card.html member=m %}{% endfor %}</div>{% endfor %}
+{% else %}
+<h2>Current members</h2>
+{% assign people = site.members | where: 'group', 'current' | where_exp: 'm', 'm.published != false' | sort: 'order' %}
+<div class="people-grid">{% for m in people %}{% include member-card.html member=m %}{% endfor %}</div>
+<h2 class="group-title" id="alumni">Alumni</h2>
+{% assign alumni = site.members | where: 'group', 'alumni' | where_exp: 'm', 'm.published != false' | sort: 'order' %}
+{% if alumni.size > 0 %}<div class="people-grid">{% for m in alumni %}{% include member-card.html member=m %}{% endfor %}</div>{% else %}<p class="empty-state">{{ site.data.site.alumni_empty | escape }}</p>{% endif %}
+{% endif %}

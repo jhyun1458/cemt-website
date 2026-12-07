@@ -1,0 +1,5 @@
+{% assign p = include.paper %}
+<article class="publication" id="paper-{{ p.title | slugify: 'latin' }}" data-search-item>
+{% if p.image and p.image != '' %}<img class="publication-image" src="{{ p.image | relative_url }}" alt="{{ p.title | escape }} 관련 그림" loading="lazy">{% endif %}
+<div><p class="paper-meta">{{ p.year }}{% if p.status == 'revision' %} · In revision{% elsif p.status == 'accepted' %} · Accepted{% elsif p.status == 'preprint' %} · Preprint{% endif %}{% if p.note != '' %} · {{ p.note | escape }}{% endif %}</p><h3>{% if p.link and p.link != '' %}<a href="{{ p.link | escape }}">{{ p.title | escape }}</a>{% else %}{{ p.title | escape }}{% endif %}</h3><p class="authors">{{ p.authors | escape }}</p>{% if p.venue and p.venue != '' %}<p class="venue">{{ p.venue | escape }}</p>{% endif %}{% if p.status == 'revision' %}<p class="status-note">원 사이트의 심사 중 표기를 유지했습니다. 게재 확정 정보가 아닙니다.</p>{% endif %}</div>
+</article>
