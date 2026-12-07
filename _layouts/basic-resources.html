@@ -1,0 +1,14 @@
+---
+layout: default
+---
+{% include page-heading.html title="더보기" text="연구실 소개와 연구활동 자료를 확인하세요." %}
+<div class="basic-directory"><a href="{{ '/about/' | relative_url }}">연구실 소개</a>
+<a href="{{ '/technology-transfer/' | relative_url }}">기술이전</a>
+<a href="{{ '/awards/' | relative_url }}">수상·선정</a>
+<a href="{{ '/collaborations/' | relative_url }}">산학연 협력</a>
+<a href="{{ '/projects/' | relative_url }}">연구과제</a>
+<a href="{{ '/facilities/' | relative_url }}">시설·장비</a>
+<a href="{{ '/seminars/' | relative_url }}">세미나·행사</a>
+<a href="{{ '/join/' | relative_url }}">모집 안내</a>
+<a href="{{ '/gallery/' | relative_url }}">사진 모음</a>
+</div>{% assign extra_pages = site.extra_pages | where_exp: "p","p.published != false" | sort: "title" %}{% if extra_pages.size > 0 %}<h2>추가 안내</h2><div class="basic-directory">{% for extra in extra_pages %}<a href="{{ extra.url | relative_url }}">{{ extra.title | escape }}</a>{% endfor %}</div>{% endif %}

@@ -1,0 +1,2 @@
+{% assign person = include.person %}{% assign person_image = person.image | default: '/images/fallback.svg' %}{% assign person_name = person.name | escape %}{% assign person_desc = person.english_name | escape %}{% assign person_affiliation = person.affiliation | escape %}
+{% include portrait.html name=person_name description=person_desc affiliation=person_affiliation image=person_image url=person.url slug=person.slug %}

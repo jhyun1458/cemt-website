@@ -10,7 +10,7 @@
   | where_exp: "file", "file.url contains '/_styles'"
 %}
 {% for style in styles %}
-  {% unless style.url contains ".map" %}
+  {% unless style.url contains ".map" or style.path == "_styles/zz-cemt.scss" or style.path == "_styles/zzz-cemt-editor.scss" %}
     <link
       href="{{ style.path | replace: ".scss", ".css" | relative_url }}"
       rel="stylesheet"

@@ -1,0 +1,5 @@
+---
+layout: default
+---
+{% include page-heading.html title="구성원" text=site.data.site.full_name %}
+{% assign member_groups = 'pi,current,alumni' | split: ',' %}{% for member_group in member_groups %}<h2>{% case member_group %}{% when 'pi' %}Principal Investigators{% when 'current' %}Current Members{% else %}Alumni{% endcase %}</h2>{% assign people = site.members | where: 'group',member_group | where_exp: 'm','m.published != false' | sort: 'order' %}<div class="basic-portraits">{% for person in people %}{% include basic-portrait.html person=person %}{% endfor %}</div>{% if member_group == 'alumni' and people.size == 0 %}<p class="center">{{ site.data.site.alumni_empty | escape }}</p>{% endif %}{% endfor %}

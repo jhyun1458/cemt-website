@@ -1,0 +1,1 @@
+{% for item in site.data.basic_navigation %}{% if item.visible != false and item.url and item.url != '' %}<a href="{% include managed-url.html url=item.url %}" {% if page.url == item.url %}aria-current="page"{% endif %}>{{ item.label | escape }}</a>{% endif %}{% endfor %}

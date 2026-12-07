@@ -1,26 +1,24 @@
 ---
 layout: default
 ---
-{% assign home_sections = site.data.home_layout | sort: 'order' %}
-{% assign hero_visible = false %}{% for section in home_sections %}{% if section.kind == 'hero' and section.visible != false %}{% assign hero_visible = true %}{% endif %}{% endfor %}
-{% unless hero_visible %}<h1 class="managed-visually-hidden">{{ site.data.site.name | escape }}</h1>{% endunless %}
-{% assign rendered_kinds = '|' %}
-{% for section in home_sections %}{% if section.visible != false %}
-{% assign section_key = section.kind | prepend: '|' | append: '|' %}
-{% assign render_section = true %}{% if rendered_kinds contains section_key %}{% unless section.kind == 'custom' %}{% assign render_section = false %}{% endunless %}{% endif %}
-{% if render_section %}<section class="managed-home-section" data-section="{{ section.kind | escape }}">
-{% case section.kind %}
-{% when 'hero' %}{% include home-sections/hero.html %}
-{% when 'shortcuts' %}{% include home-sections/shortcuts.html %}
-{% when 'intro' %}{% include home-sections/intro.html %}
-{% when 'stats' %}{% include home-sections/stats.html %}
-{% when 'research' %}{% include home-sections/research.html %}
-{% when 'impact' %}{% include home-sections/impact.html %}
-{% when 'infrastructure' %}{% include home-sections/infrastructure.html %}
-{% when 'people' %}{% include home-sections/people.html %}
-{% when 'publications' %}{% include home-sections/publications.html %}
-{% when 'news' %}{% include home-sections/news.html %}
-{% when 'contact' %}{% include home-sections/contact.html %}
-{% when 'custom' %}{% include home-sections/custom.html %}
-{% endcase %}</section>{% assign rendered_kinds = rendered_kinds | append: section.kind | append: '|' %}{% endif %}
-{% endif %}{% endfor %}
+<div class="feature basic-introduction"><div class="feature-text"><p class="eyebrow">{{ site.data.site.affiliation | escape }}</p><h1>{{ site.data.site.hero_heading | default: site.data.site.name | escape | newline_to_br }}</h1><p>{{ site.data.site.intro | escape }}</p><a class="action" href="{{ '/about/' | relative_url }}">연구실 소개</a></div><div class="feature-image basic-hero-image">{% include basic-artwork.html %}</div></div>
+{% if site.data.site.home_body and site.data.site.home_body != '' %}<div class="prose basic-home-body">{{ site.data.site.home_body | markdownify }}</div>{% endif %}
+{% if site.data.site.show_research != false %}
+{% include section.html %}
+<h2>연구 소개</h2>
+{% assign research_image = site.data.portal.research_art %}{% if research_image == nil or research_image == '' or research_image contains '/images/design/' %}{% assign research_image = '/images/design/carbon-battery-still.png' %}{% endif %}
+{% capture research_text %}{{ site.data.site.research_intro | escape }}<p><a href="{{ '/research/' | relative_url }}">연구 분야 보기</a> · <a href="{{ '/projects/' | relative_url }}">연구과제 보기</a></p>{% endcapture %}
+{% include feature.html image=research_image title="Carbon & Energy Materials" text=research_text link="/research/" %}
+{% endif %}
+{% if site.data.site.show_team != false %}
+{% include section.html %}
+<h2>연구진</h2><div class="basic-portraits">{% assign people = site.members | where: 'group','pi' | where_exp: 'p','p.published != false' | sort: 'order' %}{% for person in people limit:4 %}{% include basic-portrait.html person=person %}{% endfor %}</div><p class="center"><a href="{{ '/team/' | relative_url }}">전체 구성원 보기</a></p>
+{% endif %}
+{% if site.data.site.show_publications != false %}
+{% include section.html %}
+<h2>최근 논문</h2>{% assign papers = site.data.publications | where: 'visible',true | where: 'status','published' %}{% assign paper_count = site.data.site.home_paper_count | default: 3 | at_least: 1 | at_most: 8 %}<div class="basic-home-papers">{% for paper in papers limit:paper_count %}{% include publication.html paper=paper %}{% endfor %}</div><p class="center"><a href="{{ '/publications/' | relative_url }}">전체 논문·특허 보기</a></p>
+{% endif %}
+{% if site.data.site.show_news != false %}
+{% include section.html %}
+<h2>연구실 소식</h2>{% assign news_items = site.news | where_exp: 'n','n.published != false' | sort: 'order' %}{% assign news_count = site.data.site.home_news_count | default: 3 | at_least: 1 | at_most: 8 %}<div class="basic-home-news">{% for item in news_items limit:news_count %}<article class="basic-news-row">{% if item.image and item.image != '' %}<a href="{{ item.url | relative_url }}" aria-label="{{ item.title | escape }}"><img src="{{ item.image | relative_url }}" alt="" loading="lazy"></a>{% endif %}<div><h3><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></h3><p>{{ item.summary | escape }}</p></div></article>{% endfor %}</div><p class="center"><a href="{{ '/news/' | relative_url }}">모든 소식 보기</a></p>
+{% endif %}
